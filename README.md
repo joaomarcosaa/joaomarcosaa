@@ -1,6 +1,6 @@
 # 👋 Salve!! Eu sou o João Marcos
 
-## 💻 Desenvolvedor em Evolução
+## 💻 Desenvolvedor
 
 Sou apaixonado por tecnologia, programação e por transformar ideias em soluções reais. Atualmente estudo **desenvolvimento**, trabalho em diversos **projetos acadêmicos**, e estou sempre criando algo novo — desde **projetos Java**, **projetos em Python** até **estruturas de redes**, **HTML/CSS/JV**, e muito mais.
 
